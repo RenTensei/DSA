@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="a5e3ab42-0564-4516-a850-ba3c1d6e43e6" name="@mac 2025-08-17 23:47:32" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2025-08-17T23:47:32.2581640+02:00" queuing="2025-08-17T23:47:32.2581640+02:00" start="2025-08-17T23:47:19.3283810+02:00" finish="2025-08-17T23:47:32.9030350+02:00" />
+  <TestSettings name="default" id="5c067e5a-ce18-4b2d-8384-3ae6ea8d4e43">
+    <Deployment runDeploymentRoot="_mac_2025-08-17_23_47_32" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="fcbab4ab-bfbd-47db-ab00-22ea8af1402c" testId="dec08f1b-7536-4634-e402-6452b82883bd" testName="DSA.Tests.Testcontainers.RedisCacheTests.Cache_Expires_After_Ttl" computerName="mac" duration="00:00:02.2638700" startTime="2025-08-17T23:47:32.2266860+02:00" endTime="2025-08-17T23:47:32.2267010+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fcbab4ab-bfbd-47db-ab00-22ea8af1402c" />
+    <UnitTestResult executionId="d4382078-ff36-4e7d-8613-94f4406c6fe2" testId="2e931be5-fabb-fce0-ad82-b59fdb92079c" testName="DSA.Tests.Testcontainers.RedisCacheTests.Cache_Miss_Then_Hit" computerName="mac" duration="00:00:00.0114666" startTime="2025-08-17T23:47:32.8560830+02:00" endTime="2025-08-17T23:47:32.8560830+02:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d4382078-ff36-4e7d-8613-94f4406c6fe2">
+      <Output>
+        <StdOut>MISS for key user:85f94e50ae8c4c24bb0e474ff7f3f4ea
+HIT for key user:85f94e50ae8c4c24bb0e474ff7f3f4ea</StdOut>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="DSA.Tests.Testcontainers.RedisCacheTests.Cache_Miss_Then_Hit" storage="/users/allen/documents/dev/drafts/dsa/dsa.tests/bin/debug/net8.0/dsa.tests.dll" id="2e931be5-fabb-fce0-ad82-b59fdb92079c">
+      <Execution id="d4382078-ff36-4e7d-8613-94f4406c6fe2" />
+      <TestMethod codeBase="/Users/allen/Documents/dev/drafts/DSA/DSA.Tests/bin/Debug/net8.0/DSA.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="DSA.Tests.Testcontainers.RedisCacheTests" name="Cache_Miss_Then_Hit" />
+    </UnitTest>
+    <UnitTest name="DSA.Tests.Testcontainers.RedisCacheTests.Cache_Expires_After_Ttl" storage="/users/allen/documents/dev/drafts/dsa/dsa.tests/bin/debug/net8.0/dsa.tests.dll" id="dec08f1b-7536-4634-e402-6452b82883bd">
+      <Execution id="fcbab4ab-bfbd-47db-ab00-22ea8af1402c" />
+      <TestMethod codeBase="/Users/allen/Documents/dev/drafts/DSA/DSA.Tests/bin/Debug/net8.0/DSA.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="DSA.Tests.Testcontainers.RedisCacheTests" name="Cache_Expires_After_Ttl" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="dec08f1b-7536-4634-e402-6452b82883bd" executionId="fcbab4ab-bfbd-47db-ab00-22ea8af1402c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2e931be5-fabb-fce0-ad82-b59fdb92079c" executionId="d4382078-ff36-4e7d-8613-94f4406c6fe2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="2" executed="2" passed="2" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.5.3.1+6b60a9e56a (64-bit .NET 8.0.6)
+[xUnit.net 00:00:00.05]   Discovering: DSA.Tests
+[xUnit.net 00:00:00.08]   Discovered:  DSA.Tests
+[xUnit.net 00:00:00.09]   Starting:    DSA.Tests
+[xUnit.net 00:00:13.10]   Finished:    DSA.Tests
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>
