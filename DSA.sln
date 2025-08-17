@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# 
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DSA", "DSA\DSA.csproj", "{50CDBDB4-07D5-4760-BC3E-476B61D1EC63}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DSA.Tests", "DSA.Tests\DSA.Tests.csproj", "{3035EFA5-D32A-4028-B456-BE5FF359917D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{50CDBDB4-07D5-4760-BC3E-476B61D1EC63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50CDBDB4-07D5-4760-BC3E-476B61D1EC63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50CDBDB4-07D5-4760-BC3E-476B61D1EC63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50CDBDB4-07D5-4760-BC3E-476B61D1EC63}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3035EFA5-D32A-4028-B456-BE5FF359917D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3035EFA5-D32A-4028-B456-BE5FF359917D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3035EFA5-D32A-4028-B456-BE5FF359917D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3035EFA5-D32A-4028-B456-BE5FF359917D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

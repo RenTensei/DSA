@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  memory-chaos-tests:
+    build: .
+    container_name: dsa-memory-chaos
+    environment:
+      - DOTNET_GCHeapHardLimit=0x10000000 # 256MB heap limit
+      - DOTNET_GCAllowVeryLargeObjects=false
+    deploy:
+      resources:
+        limits:
+          memory: 512M # Container memory limit
+        reservations:
+          memory: 128M
+    volumes:
+      - ./test-results:/app/test-results
+    command:
+      ['dotnet', 'test', '--filter', 'Category=Chaos', '--logger', 'trx', '--results-directory', './test-results', '--verbosity', 'normal']
+    restart: 'no'

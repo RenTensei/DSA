@@ -1,0 +1,53 @@
+---
+alwaysApply: true
+description: 'Shell command execution requirements for this project'
+---
+
+# Shell Command Execution Rules
+
+## Required Shell: zsh Only
+
+**CRITICAL RULE**: All terminal commands in this project must be executed using zsh shell only.
+
+### Command Execution Format
+
+Always use the following format when running terminal commands:
+
+```bash
+/bin/zsh -lc 'your_command_here'
+```
+
+### Examples
+
+✅ **Correct Usage:**
+
+```bash
+/bin/zsh -lc 'docker --version'
+/bin/zsh -lc 'dotnet test DSA.sln --filter FullyQualifiedName~MyTest'
+/bin/zsh -lc 'ls -la'
+```
+
+❌ **Incorrect Usage:**
+
+```bash
+docker --version
+bash -c 'docker --version'
+sh -c 'docker --version'
+```
+
+### Rationale
+
+- This project requires zsh for consistent shell behavior
+- The `-l` flag ensures login shell environment is loaded
+- The `-c` flag executes the command string
+- This approach ensures proper environment variable loading and PATH resolution
+
+### Docker Integration
+
+When running containerized commands that need shell access:
+
+```bash
+/bin/zsh -lc 'docker run --rm -v "$(pwd):/workspace" -w /workspace mcr.microsoft.com/dotnet/sdk:8.0 dotnet test'
+```
+
+This rule applies to all terminal command execution in this codebase.
